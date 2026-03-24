@@ -32,6 +32,7 @@
 ---
 
 ## 📊 教程导航（按学习路径）
+- [claw-army/claude-node](https://github.com/claw-army/claude-node) - Python subprocess bridge for Claude Code CLI, giving Python code direct access to Claude Code native capabilities via stream-json.
 
 ### 🎯 零基础入门（必读）
 - 📖 [第1章：认识OpenClaw](docs/01-basics/01-introduction.md) - 5分钟了解核心价值
